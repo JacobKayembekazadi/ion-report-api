@@ -1,0 +1,6 @@
+{
+  "name": "ion-report-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "build": "echo ok" }
+}
